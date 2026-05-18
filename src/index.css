@@ -1,0 +1,35 @@
+:root {
+  --primary: #2d6a4f;
+  --primary-dark: #1b4332;
+  --surface: #f8faf8;
+  --border: #e2e8e4;
+  --text: #1a2e1a;
+  --text-muted: #5c6b5c;
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color: var(--text);
+  background-color: #f0f4f0;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+button {
+  font-family: inherit;
+}
